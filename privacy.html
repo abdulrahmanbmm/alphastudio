@@ -70,8 +70,9 @@
   <p>
     AlphaVideoStudio is a local-first desktop application and does not operate a remote backend server to collect, store,
     or monetize your Google user data. When you sign in, your OAuth credentials (<code>youtube_token.json</code>) and
-    cached channel profile (<code>google_user_profile.json</code>) are stored locally in your application directory on
-    your computer.
+    API keys are protected locally on your Windows device using Windows Data Protection API (DPAPI) encryption, and
+    cached channel profile metadata (<code>google_user_profile.json</code>) is stored locally in your per-user AppData
+    directory — never sent to any developer server.
   </p>
   <p>
     We do <strong>not</strong> sell, rent, trade, or transfer your Google user data to third parties, data brokers, or
